@@ -1,0 +1,181 @@
+---
+title: "BitLocker 복구 키 찾기, Microsoft 계정에서 확인하는 순서"
+description: "BitLocker 복구 키 찾기는 복구 키 ID 처음 8자리를 적고, 다른 기기에서 aka.ms/myrecoverykey에 로그인해 같은 ID의 키를 고르면 됩니다. 회사 PC도 정리했습니다."
+date: "2026-11-29"
+updated: "2026-11-29"
+publishAt: "2026-11-29T10:41"
+draft: false
+category: "pc"
+tags: ["BitLocker 복구 키", "비트라커 복구 키", "BitLocker 복구 화면"]
+kind: "error-fix"
+device: "Windows 11 컴퓨터 + 다른 기기 브라우저"
+os: "한국어 화면"
+app: "BitLocker · Microsoft 계정"
+appVersion: "Windows 11"
+verification: "공식 문서 확인"
+verifiedDate: "2026-11-29"
+symptoms: "컴퓨터를 켜자 BitLocker 복구 키를 입력하라는 파란 화면이 뜨고, 윈도우로 들어가지 못합니다."
+quickAnswer: "복구 화면의 복구 키 ID 처음 8자리를 적고, 휴대폰이나 다른 PC 브라우저에서 aka.ms/myrecoverykey에 내 Microsoft 계정으로 로그인하세요. 키 ID가 같은 줄의 48자리 복구 키를 잠긴 PC에 입력하면 됩니다."
+steps:
+  - title: "복구 키 ID 적어 두기"
+    body: "복구 화면에 보이는 복구 키 ID의 처음 8자리를 종이에 적습니다."
+  - title: "다른 기기에서 로그인"
+    body: "휴대폰이나 다른 PC 브라우저에서 aka.ms/myrecoverykey를 열고 Microsoft 계정으로 로그인합니다."
+  - title: "키 ID가 같은 키 고르기"
+    body: "적어 둔 8자리와 같은 키 ID를 찾아 그 줄의 48자리 복구 키를 확인합니다."
+  - title: "복구 키 입력"
+    body: "잠긴 PC의 입력칸에 48자리 복구 키를 그대로 입력합니다."
+sources:
+  - title: "Microsoft 지원, BitLocker 복구 키 찾기"
+    url: "https://support.microsoft.com/ko-kr/windows/windows%EC%97%90%EC%84%9C-bitlocker-%EB%B3%B5%EA%B5%AC-%ED%82%A4-%EC%B0%BE%EA%B8%B0-6b71ad27-0b89-ea08-f143-056f5ab347d6"
+heroImage: "/thumb/posts/bitlocker-recovery-key/card.png"
+images:
+  - id: "keyid"
+    src: "/posts/bitlocker-recovery-key/bitlocker-recovery-screen-key-id.webp"
+    alt: "BitLocker 복구 화면 키 ID 위치를 다시 그린 도식으로, 복구 키 ID 처음 8자리, Microsoft 계정 힌트, 48자리 입력칸에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "복구 키 ID 처음 8자리를 먼저 적어 둡니다."
+    type: "reproduction"
+    badge: true
+  - id: "signin"
+    src: "/posts/bitlocker-recovery-key/microsoft-account-recovery-key-sign-in.webp"
+    alt: "aka.ms/myrecoverykey로 연 Microsoft 계정 BitLocker 복구 키 로그인 화면에서 이메일 입력칸과 다음 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "다른 기기에서 aka.ms/myrecoverykey를 열면 이 로그인 화면이 나옵니다."
+    type: "capture"
+    badge: false
+  - id: "match"
+    src: "/posts/bitlocker-recovery-key/microsoft-account-recovery-keys-page.webp"
+    alt: "Microsoft 계정 BitLocker 복구 키 확인 페이지를 다시 그린 도식으로, 적어 둔 키 ID와 같은 줄과 같은 줄의 48자리 복구 키에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "키 ID가 같은 줄의 복구 키를 고릅니다. 번호는 예시입니다."
+    type: "reproduction"
+    badge: true
+  - id: "work"
+    src: "/posts/bitlocker-recovery-key/work-school-account-bitlocker-key.webp"
+    alt: "회사·학교 계정에서 BitLocker 복구 키 찾는 순서 도식으로, aka.ms/aadrecoverykey 열기, 로그인, 디바이스 펼치기, BitLocker 키 보기, 키 ID로 찾기에 파란 번호가 표시되어 있습니다."
+    caption: "회사·학교 PC는 조직 계정에서 BitLocker 키 보기를 누릅니다."
+    type: "reproduction"
+    badge: true
+featured: false
+articleId: "tech-0018"
+errorCode: "BitLocker 복구 키"
+reproduced: false
+dataLossRisk: true
+recheckRequired: false
+thumbTitle: "BitLocker 복구 키\n찾는 순서"
+thumbSubtitle: "Microsoft 계정에서 확인"
+검색어: "BitLocker 복구 키 찾기"
+근거: ["F1", "F2", "F3"]
+---
+
+BitLocker 복구 키 찾기는 다른 기기에서 내 Microsoft 계정에 로그인하는 것부터 합니다. 복구 키는 48자리 숫자이고, 대부분 그 계정에 저장되어 있습니다.
+
+## 증상
+
+컴퓨터를 켰는데 윈도우 대신 BitLocker 복구 키를 입력하라는 화면이 뜹니다. 업데이트, 하드웨어 변경, 보안 문제 뒤에 갑자기 뜰 수 있습니다.
+
+## 원인
+
+BitLocker는 드라이브를 암호화해 둡니다. 윈도우가 평소처럼 자동으로 잠금을 풀지 못하면, 주인이 맞는지 확인하려고 복구 키를 묻습니다.
+
+## 첫째 단계. 복구 키 ID 적어 두기
+
+<Shot
+  id="keyid"
+  src="/posts/bitlocker-recovery-key/bitlocker-recovery-screen-key-id.webp"
+  alt="BitLocker 복구 화면 키 ID 위치를 다시 그린 도식으로, 복구 키 ID 처음 8자리, Microsoft 계정 힌트, 48자리 입력칸에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="복구 키 ID 처음 8자리를 먼저 적어 둡니다."
+  type="reproduction"
+  badge={true}
+/>
+
+복구 화면에서 '복구 키 ID'를 찾습니다.
+
+ID의 처음 8자리를 종이에 적습니다. 키가 여러 개일 때 맞는 키를 고르는 데 씁니다.
+
+Windows 11 24H2부터는 이 화면에 키가 저장된 Microsoft 계정 힌트도 나옵니다. 어떤 계정인지 함께 적어 둡니다.
+
+## 둘째 단계. 다른 기기에서 Microsoft 계정 로그인
+
+<Shot
+  id="signin"
+  src="/posts/bitlocker-recovery-key/microsoft-account-recovery-key-sign-in.webp"
+  alt="aka.ms/myrecoverykey로 연 Microsoft 계정 BitLocker 복구 키 로그인 화면에서 이메일 입력칸과 다음 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="다른 기기에서 aka.ms/myrecoverykey를 열면 이 로그인 화면이 나옵니다."
+  type="capture"
+  badge={false}
+/>
+
+휴대폰이나 다른 PC에서 브라우저를 엽니다.
+
+주소창에 aka.ms/myrecoverykey를 입력합니다.
+
+이메일 칸에 PC에서 쓰던 Microsoft 계정을 넣고 '다음'을 누릅니다. 비밀번호를 넣어 로그인합니다.
+
+## 셋째 단계. 키 ID가 같은 키 고르기
+
+<Shot
+  id="match"
+  src="/posts/bitlocker-recovery-key/microsoft-account-recovery-keys-page.webp"
+  alt="Microsoft 계정 BitLocker 복구 키 확인 페이지를 다시 그린 도식으로, 적어 둔 키 ID와 같은 줄과 같은 줄의 48자리 복구 키에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="키 ID가 같은 줄의 복구 키를 고릅니다. 번호는 예시입니다."
+  type="reproduction"
+  badge={true}
+/>
+
+복구 키 목록에서 적어 둔 8자리와 같은 키 ID를 찾습니다.
+
+같은 줄의 48자리 복구 키를 확인합니다.
+
+## 넷째 단계. 복구 키 입력
+
+잠긴 PC의 입력칸에 48자리 복구 키를 그대로 입력합니다.
+
+Enter를 누르면 드라이브 잠금이 풀리고 윈도우가 시작됩니다.
+
+## 목록에 키가 없을 때 볼 곳
+
+### 회사·학교 PC
+
+<Shot
+  id="work"
+  src="/posts/bitlocker-recovery-key/work-school-account-bitlocker-key.webp"
+  alt="회사·학교 계정에서 BitLocker 복구 키 찾는 순서 도식으로, aka.ms/aadrecoverykey 열기, 로그인, 디바이스 펼치기, BitLocker 키 보기, 키 ID로 찾기에 파란 번호가 표시되어 있습니다."
+  caption="회사·학교 PC는 조직 계정에서 BitLocker 키 보기를 누릅니다."
+  type="reproduction"
+  badge={true}
+/>
+
+다른 기기에서 aka.ms/aadrecoverykey를 엽니다.
+
+회사 또는 학교 계정으로 로그인합니다.
+
+디바이스를 고르고, 잠긴 PC를 펼칩니다.
+
+'BitLocker 키 보기'를 누르고 키 ID가 같은 키를 찾습니다. 안 보이면 회사 IT 담당자에게 묻습니다.
+
+### 다른 Microsoft 계정
+
+PC를 처음 설정해 준 가족이나 판매점 계정에 저장됐을 수 있습니다. 복구 화면의 계정 힌트와 같은 계정으로 다시 로그인해 봅니다.
+
+### 인쇄한 종이·USB
+
+BitLocker를 켤 때 키를 인쇄했을 수 있습니다. PC 관련 서류를 둔 곳을 찾아봅니다.
+
+USB 플래시 드라이브에 저장했다면 잠긴 PC에 꽂고 화면 안내를 따릅니다. 텍스트 파일로 저장했다면 다른 기기에서 열어 봅니다.
+
+## 끝내 키가 없을 때
+
+Microsoft 지원도 잃어버린 복구 키를 찾아 주거나 새로 만들어 줄 수 없습니다. 키 없이 BitLocker를 푸는 방법은 없습니다.
+
+이때는 Windows 복구 옵션으로 PC를 초기화해야 합니다. 초기화하면 모든 파일이 지워지니, 위 위치를 모두 확인한 뒤 마지막에 합니다.
+
+컴퓨터가 켜진 뒤 유난히 느리면 [디스크 사용량이 꽉 찰 때 해결 순서](/disk-usage-100-percent/)도 봅니다.
+
+## 자주 묻는 질문
+
+키 ID는 왜 봐야 하나요? 계정에 키가 여러 개 있을 수 있습니다. 키 ID가 같은 키만 이 PC를 엽니다.
+
+회사 PC인데 개인 계정에 없어요. 회사 PC는 조직 계정에 저장되는 경우가 많습니다. aka.ms/aadrecoverykey를 보거나 IT 담당자에게 묻습니다.
+
+다시 안 뜨게 할 수 있나요? 업데이트나 부품 교체 뒤에 다시 뜰 수 있습니다. 내 계정에 키가 있는지 미리 확인해 두면 다음에 바로 풀 수 있습니다.
+
+키 없이 우회하는 방법이 있나요? 없습니다. 키 없이 풀어 준다는 프로그램이나 사이트는 믿지 않습니다.

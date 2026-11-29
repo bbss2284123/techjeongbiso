@@ -1,0 +1,16 @@
+facts:
+  - id: F1
+    value: "48자리"
+    source: "https://support.microsoft.com/ko-kr/windows/windows%EC%97%90%EC%84%9C-bitlocker-%EB%B3%B5%EA%B5%AC-%ED%82%A4-%EC%B0%BE%EA%B8%B0-6b71ad27-0b89-ea08-f143-056f5ab347d6"
+    checkedAt: "2026-11-29"
+    note: "Microsoft 지원 'BitLocker 복구 키 찾기'. 복구 키는 드라이브에 다시 액세스할 수 있는 48자리 숫자. 메시지가 뜨면 복구 키 ID의 처음 8자리를 기록. Microsoft 지원은 손실된 복구 키를 검색·제공·다시 만들 수 없음. 키를 못 찾으면 Windows 복구 옵션으로 초기화해야 하며 모든 파일이 제거됨."
+  - id: F2
+    value: "aka.ms/myrecoverykey"
+    source: "https://support.microsoft.com/ko-kr/windows/windows%EC%97%90%EC%84%9C-bitlocker-%EB%B3%B5%EA%B5%AC-%ED%82%A4-%EC%B0%BE%EA%B8%B0-6b71ad27-0b89-ea08-f143-056f5ab347d6"
+    checkedAt: "2026-11-29"
+    note: "다른 디바이스에서 https://aka.ms/myrecoverykey 에 Microsoft 계정으로 로그인해 키 ID를 찾음. Windows 11 24H2부터 복구 화면에 연결된 Microsoft 계정 힌트 표시. 회사·학교: https://aka.ms/aadrecoverykey → 로그인 → 디바이스 선택·펼치기 → BitLocker 키 보기 → 키 ID로 찾기. 인쇄물, USB 플래시 드라이브 확인. 로그인 화면은 2026-11-29 직접 캡처(account.microsoft.com 리디렉션), 복구 화면·키 목록·조직 계정 순서는 공식 문서 문구로 다시 그린 도식."
+  - id: F3
+    value: "100"
+    source: "https://techjeongbiso.com/disk-usage-100-percent/"
+    checkedAt: "2026-11-29"
+    note: "내부 링크 주소(/disk-usage-100-percent/)에 들어간 숫자. 본문 사실 수치 아님."
