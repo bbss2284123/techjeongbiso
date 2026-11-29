@@ -1,0 +1,229 @@
+---
+title: "줌 마이크 안됨, 크롬·윈도우 마이크 권한 켜는 순서"
+description: "줌 마이크 안됨은 크롬이 줌 사이트의 마이크를 막아 둔 경우가 많습니다. 주소창 왼쪽 아이콘에서 마이크를 켜고 새로고침한 뒤, 윈도우 마이크 권한까지 확인하는 순서입니다."
+date: "2026-11-29"
+updated: "2026-11-29"
+publishAt: "2026-11-29T14:37"
+draft: false
+category: "apps"
+tags: ["줌 마이크 안됨", "Zoom 마이크 권한", "줌 소리 안들림"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Zoom 웹 · Chrome"
+appVersion: "app.zoom.us"
+verification: "공식 문서 확인"
+verifiedDate: "2026-11-29"
+symptoms: "줌 회의에서 내 목소리가 안 나가고, 오디오 아이콘에 빨간 경고 표시가 붙거나 '이전에 이 사이트에 마이크 권한을 허용하지 않았습니다' 창이 뜹니다."
+quickAnswer: "크롬 주소창 왼쪽의 사이트 정보 아이콘을 눌러 '마이크' 스위치를 켜고 새로고침하세요. 그래도 안 되면 윈도우 설정의 개인 정보 및 보안 > 마이크에서 스위치 3개를 모두 켭니다."
+steps:
+  - title: "사이트 정보 아이콘 누르기"
+    body: "줌 화면에서 크롬 주소창 왼쪽의 아이콘을 누릅니다."
+  - title: "마이크 스위치 켜기"
+    body: "창에 보이는 '마이크' 스위치를 눌러 파란색으로 켭니다."
+  - title: "새로고침하고 허용"
+    body: "새로고침을 누르고, 권한 요청 창이 뜨면 '사이트에 있는 동안 허용'을 누릅니다."
+  - title: "마이크 선택 확인"
+    body: "오디오 아이콘 옆 화살표를 눌러 쓰려는 마이크에 체크가 있는지 봅니다."
+  - title: "윈도우 마이크 권한 켜기"
+    body: "설정의 개인 정보 및 보안 > 마이크에서 스위치 3개를 모두 켭니다."
+sources:
+  - title: "Google Chrome 고객센터, Chrome에서 카메라와 마이크 사용"
+    url: "https://support.google.com/chrome/answer/2693767?hl=ko"
+  - title: "Microsoft 지원, Windows 카메라, 마이크 및 개인 정보"
+    url: "https://support.microsoft.com/ko-kr/windows/windows%EC%97%90%EC%84%9C-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%A7%88%EC%9D%B4%ED%81%AC-%EB%B0%8F-%EA%B0%9C%EC%9D%B8-%EC%A0%95%EB%B3%B4-%EB%B3%B4%ED%98%B8-a83257bc-e990-d54a-d212-b5e41beba857"
+heroImage: "/thumb/posts/zoom-mic-not-working/card.png"
+images:
+  - id: "symptom"
+    src: "/posts/zoom-mic-not-working/zoom-mic-permission-blocked-chrome.webp"
+    alt: "줌 웹 회의 참가 화면 위에 크롬의 '이전에 이 사이트에 마이크 권한을 허용하지 않았습니다' 창이 뜬 모습으로, 안내 문구에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "크롬이 줌의 마이크를 막아 두면 이 창이 뜹니다."
+    type: "capture"
+    badge: false
+  - id: "siteinfo"
+    src: "/posts/zoom-mic-not-working/chrome-site-info-mic-toggle-off.webp"
+    alt: "줌 마이크 안됨 상황에서 크롬 주소창 왼쪽 사이트 정보 아이콘과 꺼져 있는 마이크 스위치에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "주소창 왼쪽 아이콘을 누르면 마이크 스위치가 꺼져 있습니다."
+    type: "capture"
+    badge: false
+  - id: "toggleon"
+    src: "/posts/zoom-mic-not-working/chrome-mic-toggle-on-reload.webp"
+    alt: "크롬 사이트 정보 창에서 파란색으로 켠 마이크 스위치와 주소창 옆 새로고침 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "스위치를 켠 다음 새로고침을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "allow"
+    src: "/posts/zoom-mic-not-working/zoom-web-chrome-mic-allow-prompt.webp"
+    alt: "app.zoom.us에서 카메라와 마이크 사용을 묻는 크롬 권한 요청 창의 '사이트에 있는 동안 허용' 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "권한 요청 창이 뜨면 '사이트에 있는 동안 허용'을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "select"
+    src: "/posts/zoom-mic-not-working/zoom-web-mic-select-test.webp"
+    alt: "줌 웹 미리보기 화면에서 오디오 아이콘 옆 화살표, 마이크 선택 목록, 초록색으로 움직이는 마이크 아이콘에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "쓰려는 마이크에 체크가 있는지 보고, 말할 때 아이콘이 초록색으로 움직이는지 봅니다. 장치 이름은 가렸습니다."
+    type: "capture"
+    badge: false
+  - id: "settings"
+    src: "/posts/zoom-mic-not-working/chrome-settings-zoom-mic-allow.webp"
+    alt: "크롬 설정의 app.zoom.us 사이트 권한 화면에서 마이크 항목 드롭다운과 '허용' 선택지에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "크롬 설정에서도 줌 사이트의 마이크를 '허용'으로 바꿀 수 있습니다."
+    type: "capture"
+    badge: false
+  - id: "windows"
+    src: "/posts/zoom-mic-not-working/windows-mic-permission-zoom.webp"
+    alt: "윈도우 마이크 권한에서 줌 허용하는 순서를 다시 그린 도식으로, 개인 정보 및 보안 메뉴와 마이크 액세스, 앱이 마이크에 액세스하도록 허용, 데스크톱 앱이 마이크에 액세스하도록 허용 스위치에 파란 번호가 표시되어 있습니다."
+    caption: "윈도우 설정의 마이크 화면에서 스위치 3개를 모두 켭니다."
+    type: "reproduction"
+    badge: true
+featured: false
+articleId: "tech-0019"
+reproduced: false
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "줌 마이크 안됨\n권한 켜는 순서"
+thumbSubtitle: "크롬·윈도우 화면으로"
+검색어: "줌 마이크 안됨"
+근거: ["F1", "F2", "F3"]
+---
+
+줌 마이크 안됨은 크롬이 줌 사이트의 마이크를 막아 둔 경우가 가장 많습니다. 주소창에서 마이크를 켜고 새로고침하면 대부분 바로 풀립니다.
+
+## 증상
+
+<Shot
+  id="symptom"
+  src="/posts/zoom-mic-not-working/zoom-mic-permission-blocked-chrome.webp"
+  alt="줌 웹 회의 참가 화면 위에 크롬의 '이전에 이 사이트에 마이크 권한을 허용하지 않았습니다' 창이 뜬 모습으로, 안내 문구에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="크롬이 줌의 마이크를 막아 두면 이 창이 뜹니다."
+  type="capture"
+  badge={false}
+/>
+
+줌 회의에서 내 말이 상대에게 안 들립니다.
+
+오디오 아이콘에 빨간 경고 표시가 붙습니다. 'Use microphone'을 누르면 '이전에 이 사이트에 마이크 권한을 허용하지 않았습니다' 창이 뜹니다.
+
+## 원인
+
+예전에 권한 요청 창을 닫았거나 '허용 안함'을 눌렀기 때문입니다. 크롬은 그 선택을 기억하고 줌의 마이크 사용을 계속 막습니다.
+
+윈도우 설정에서 마이크 권한이 꺼져 있어도 같은 증상이 납니다.
+
+## 첫째 단계. 사이트 정보 아이콘 누르기
+
+<Shot
+  id="siteinfo"
+  src="/posts/zoom-mic-not-working/chrome-site-info-mic-toggle-off.webp"
+  alt="줌 마이크 안됨 상황에서 크롬 주소창 왼쪽 사이트 정보 아이콘과 꺼져 있는 마이크 스위치에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="주소창 왼쪽 아이콘을 누르면 마이크 스위치가 꺼져 있습니다."
+  type="capture"
+  badge={false}
+/>
+
+줌 회의 화면에서 크롬 주소창 맨 왼쪽 아이콘을 누릅니다.
+
+작은 창이 열리고 '마이크' 줄이 보입니다. 스위치가 회색이면 꺼진 상태입니다.
+
+## 둘째 단계. 마이크 스위치 켜고 새로고침
+
+<Shot
+  id="toggleon"
+  src="/posts/zoom-mic-not-working/chrome-mic-toggle-on-reload.webp"
+  alt="크롬 사이트 정보 창에서 파란색으로 켠 마이크 스위치와 주소창 옆 새로고침 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="스위치를 켠 다음 새로고침을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+'마이크' 스위치를 눌러 파란색으로 켭니다.
+
+주소창 왼쪽의 새로고침 버튼을 누릅니다. 회의 중이었다면 다시 참가합니다.
+
+## 셋째 단계. 권한 요청 창에서 허용
+
+<Shot
+  id="allow"
+  src="/posts/zoom-mic-not-working/zoom-web-chrome-mic-allow-prompt.webp"
+  alt="app.zoom.us에서 카메라와 마이크 사용을 묻는 크롬 권한 요청 창의 '사이트에 있는 동안 허용' 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="권한 요청 창이 뜨면 '사이트에 있는 동안 허용'을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+줌 안내 창에서 'Use microphone'을 누릅니다.
+
+크롬 권한 요청 창이 뜨면 '사이트에 있는 동안 허용'을 누릅니다. 창을 닫거나 '허용 안함'을 누르면 다시 막힙니다.
+
+## 넷째 단계. 마이크 선택 확인
+
+<Shot
+  id="select"
+  src="/posts/zoom-mic-not-working/zoom-web-mic-select-test.webp"
+  alt="줌 웹 미리보기 화면에서 오디오 아이콘 옆 화살표, 마이크 선택 목록, 초록색으로 움직이는 마이크 아이콘에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="쓰려는 마이크에 체크가 있는지 보고, 말할 때 아이콘이 초록색으로 움직이는지 봅니다. 장치 이름은 가렸습니다."
+  type="capture"
+  badge={false}
+/>
+
+오디오 아이콘 옆 작은 화살표를 누릅니다.
+
+'마이크 선택'에서 쓰려는 마이크(헤드셋, 노트북 마이크 등)에 체크가 있는지 봅니다. 없으면 그 이름을 누릅니다.
+
+말을 해 봅니다. 마이크 아이콘 안이 초록색으로 움직이면 소리가 들어가는 것입니다.
+
+## 다섯째 단계. 윈도우 마이크 권한 켜기
+
+<Shot
+  id="windows"
+  src="/posts/zoom-mic-not-working/windows-mic-permission-zoom.webp"
+  alt="윈도우 마이크 권한에서 줌 허용하는 순서를 다시 그린 도식으로, 개인 정보 및 보안 메뉴와 마이크 액세스, 앱이 마이크에 액세스하도록 허용, 데스크톱 앱이 마이크에 액세스하도록 허용 스위치에 파란 번호가 표시되어 있습니다."
+  caption="윈도우 설정의 마이크 화면에서 스위치 3개를 모두 켭니다."
+  type="reproduction"
+  badge={true}
+/>
+
+크롬 권한을 켰는데도 아이콘이 안 움직이면 윈도우 권한을 봅니다.
+
+시작 > 설정 > 개인 정보 및 보안 > 마이크를 엽니다.
+
+'마이크 액세스'를 켭니다.
+
+'앱이 마이크에 액세스하도록 허용'을 켭니다.
+
+'데스크톱 앱이 마이크에 액세스하도록 허용'을 켭니다. 크롬과 줌 앱은 이 스위치의 영향을 받습니다.
+
+크롬을 껐다 켜고 회의에 다시 들어갑니다.
+
+## 크롬 설정에서 바꾸는 방법
+
+<Shot
+  id="settings"
+  src="/posts/zoom-mic-not-working/chrome-settings-zoom-mic-allow.webp"
+  alt="크롬 설정의 app.zoom.us 사이트 권한 화면에서 마이크 항목 드롭다운과 '허용' 선택지에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="크롬 설정에서도 줌 사이트의 마이크를 '허용'으로 바꿀 수 있습니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창 아이콘 창에 마이크 줄이 없으면 맨 아래 '사이트 설정'을 누릅니다.
+
+'마이크' 오른쪽 칸을 누르고 '허용'을 고릅니다. 줌 탭으로 돌아가 새로고침합니다.
+
+## 그래도 안 될 때
+
+헤드셋 줄에 음소거 스위치가 있으면 풀어 둡니다.
+
+블루투스 헤드셋은 연결을 끊었다가 다시 연결합니다. 회의를 나갔다 다시 들어가고, 그래도 안 되면 컴퓨터를 다시 시작합니다.
+
+회사·학교 컴퓨터는 관리자가 마이크 권한을 막아 둘 수 있습니다. 이때는 담당자에게 묻습니다.
+
+크롬 자체가 느리거나 자주 멈추면 [크롬 느려짐 해결 순서](/chrome-slow/)도 봅니다.
+
+## 자주 묻는 질문
+
+상대 목소리만 안 들려요. 스피커 문제입니다. 오디오 아이콘 옆 화살표의 '스피커 선택'에서 쓰는 스피커에 체크가 있는지 봅니다.
+
+줌 앱에서도 마이크가 안 돼요. 윈도우 설정의 '데스크톱 앱이 마이크에 액세스하도록 허용'이 켜져 있는지 먼저 봅니다.
+
+휴대폰 줌은 어떻게 하나요? 휴대폰 설정의 앱 권한에서 Zoom의 마이크를 허용합니다.
