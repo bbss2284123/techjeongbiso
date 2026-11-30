@@ -1,0 +1,16 @@
+facts:
+  - id: F1
+    value: "0x80070422"
+    source: "https://support.microsoft.com/ko-kr/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows"
+    checkedAt: "2026-11-30"
+    note: "Microsoft 지원 'Windows 업데이트 문제 해결'(Windows 11 화면 기준 메뉴). 0x80070422: Windows 업데이트 서비스가 비활성화되거나 중지됨. Win + R → services.msc → Enter → Windows 업데이트 서비스 오른쪽 단추 → 속성 → 시작 유형 자동 → 중지된 경우 시작 → 적용 → 확인 → PC 다시 시작 후 업데이트 확인. 문제 해결사: 시작 > 설정 > 시스템 > 문제 해결 > 기타 문제 해결사 > Windows 업데이트 > 실행. 이미지는 공식 문서의 메뉴 이름으로 다시 그린 단계 도식."
+  - id: F2
+    value: "0x80070422"
+    source: "https://support.microsoft.com/ko-kr/windows/deployment/install-upgrade/get-help-with-windows-upgrade-and-installation-errors"
+    checkedAt: "2026-11-30"
+    note: "Microsoft 지원 'Windows 업그레이드 및 설치 오류에 대한 도움말 보기'. 0x80070422 서비스를 사용하지 않도록 설정되어 있으므로 서비스를 시작할 수 없음. Windows 업데이트 서비스 사용 설정 확인, 수동 시작, 구성 요소 다시 설정."
+  - id: F3
+    value: "100"
+    source: "https://techjeongbiso.com/disk-usage-100-percent/"
+    checkedAt: "2026-11-30"
+    note: "내부 링크 주소(/disk-usage-100-percent/)와 링크 문구에 들어간 숫자. 본문 사실 수치 아님."
