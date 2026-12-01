@@ -1,0 +1,16 @@
+facts:
+  - id: F1
+    value: "열기 및 복구"
+    source: "https://support.microsoft.com/ko-kr/excel/repair-a-corrupted-workbook"
+    checkedAt: "2026-12-01"
+    note: "Microsoft 지원 '손상된 통합 문서 복구'. 파일>열기 → 위치·폴더 → 손상된 통합 문서 선택 → 열기 단추 옆 화살표 → 열기 및 복구 → 복구, 안 되면 데이터 추출(값과 수식). 디스크·네트워크 오류면 로컬 디스크로 옮긴 뒤 시도. 이미지는 공식 문서 메뉴 이름으로 다시 그린 단계 도식."
+  - id: F2
+    value: "excel /safe"
+    source: "https://support.microsoft.com/ko-kr/office/lifecycle/open-office-apps-in-safe-mode-on-a-windows-pc"
+    checkedAt: "2026-12-01"
+    note: "Microsoft 지원 'Windows PC 안전 모드에서 Office 앱 열기'. Ctrl 누른 채 바로 가기 두 번 클릭 또는 Win+R → excel /safe → 확인."
+  - id: F3
+    value: "제한된 보기"
+    source: "https://support.microsoft.com/ko-kr/office/collab-files/what-is-protected-view"
+    checkedAt: "2026-12-01"
+    note: "Microsoft 지원 '제한된 보기의 정의'. 노란 메시지 표시줄의 편집 사용, 빨간 표시줄이면 파일 > 편집. 인터넷 파일 문구 '주의하세요. 인터넷의 파일에는 바이러스가 있을 수 있습니다...'."
