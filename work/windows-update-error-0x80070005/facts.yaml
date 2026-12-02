@@ -1,0 +1,16 @@
+facts:
+  - id: F1
+    value: "0x80070005"
+    source: "https://support.microsoft.com/ko-kr/windows/deployment/updates-lifecycle/troubleshoot-problems-updating-windows"
+    checkedAt: "2026-12-02"
+    note: "Microsoft 지원 'Windows 업데이트 문제 해결'(Windows 11 화면 기준 메뉴). 0x80070005: 액세스 거부 오류 또는 업데이트를 설치할 수 있는 권한 부족 → 관리자 액세스 권한 확인(없으면 관리자 계정 만들기 또는 관리자에게 설치 요청), 바이러스 백신/방화벽 일시 사용 안 함(시작 메뉴에서 앱 열기 → 설정·도구·보호 탭 → 일시 중지 → 10분, 1시간 등 기간 선택), 백신 업데이트. 문제 해결사: 시작 > 설정 > 시스템 > 문제 해결 > 기타 문제 해결사 > Windows 업데이트 > 실행. 고급: 검색 상자에 command prompt → 관리자 권한으로 실행 → 예 → net stop bits / net stop wuauserv / ren %systemroot%\\softwaredistribution softwaredistribution.bak / ren %systemroot%\\system32\\catroot2 catroot2.bak / net start bits / net start wuauserv (6줄) → 창 닫고 다시 시작. 타사 보안 소프트웨어 임시 제거 후 업데이트 뒤 재설치 가능. 이미지는 공식 문서의 메뉴 이름으로 다시 그린 단계 도식."
+  - id: F2
+    value: "관리자"
+    source: "https://support.microsoft.com/ko-kr/windows/activation/activate-windows"
+    checkedAt: "2026-12-02"
+    note: "Microsoft 지원 'Windows 정품 인증'. 관리자 계정 확인: 시작 > 설정 > 계정 > 사용자 정보, 사용자 이름 아래에 관리자가 표시됨."
+  - id: F3
+    value: "0x80070422"
+    source: "https://techjeongbiso.com/windows-update-error-0x80070422/"
+    checkedAt: "2026-12-02"
+    note: "내부 링크 주소와 링크 문구의 오류 코드. 본문 사실 수치 아님."
