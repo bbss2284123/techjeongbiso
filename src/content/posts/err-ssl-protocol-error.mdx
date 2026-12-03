@@ -1,0 +1,155 @@
+---
+title: "ERR_SSL_PROTOCOL_ERROR 해결, 크롬 보안 연결 오류 뜰 때"
+description: "크롬에 ERR_SSL_PROTOCOL_ERROR, 사이트에 보안 연결할 수 없음이 뜨면 보안 연결 과정이 실패한 상태예요. 주소 확인, 기록 삭제, 프록시·백신, 날짜, 크롬 업데이트 순서로 해결해요."
+date: "2026-12-03"
+updated: "2026-12-03"
+publishAt: "2026-12-03T14:27"
+draft: false
+category: "apps"
+tags: ["크롬", "ERR_SSL_PROTOCOL_ERROR"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Chrome"
+appVersion: "156.0.8078.47"
+verification: "직접 재현·검증"
+verifiedDate: "2026-12-03"
+symptoms: "사이트에 보안 연결할 수 없음, 잘못된 응답을 전송했습니다, ERR_SSL_PROTOCOL_ERROR가 보입니다."
+quickAnswer: "크롬 인터넷 사용 기록에서 쿠키와 캐시를 지우고, VPN이나 백신의 HTTPS 검사를 잠시 끈 뒤 다시 여세요. 공유기 관리 페이지처럼 직접 입력한 주소라면 https를 http로 바꿔 보세요."
+steps:
+  - title: "오류 코드와 다른 사이트 확인"
+    body: "ERR_SSL_PROTOCOL_ERROR 줄을 확인하고 새로고침한 뒤, 다른 사이트와 다른 기기에서도 같은지 봅니다."
+  - title: "주소 확인"
+    body: "공유기·NAS처럼 직접 입력한 주소면 https를 http로 바꿔 엽니다."
+  - title: "인터넷 사용 기록 삭제"
+    body: "더보기로 기간을 넓히고 쿠키와 캐시를 선택한 뒤 이 기기에서 삭제를 누릅니다."
+  - title: "프록시·VPN·백신 확인"
+    body: "설정, 시스템에서 프록시를 보고, VPN과 백신의 HTTPS 검사를 잠시 끕니다."
+  - title: "날짜와 시간 확인"
+    body: "Windows 설정, 시간 및 언어, 날짜 및 시간에서 자동으로 시간 설정을 켭니다."
+  - title: "크롬 업데이트"
+    body: "설정, Chrome 정보에서 업데이트하고 다시 시작을 누릅니다."
+sources:
+  - title: "Chrome 고객센터, 일반적인 오류 메시지"
+    url: "https://support.google.com/chrome/answer/95669?hl=ko"
+  - title: "Chrome 고객센터, 연결 및 로드 오류 해결하기"
+    url: "https://support.google.com/chrome/answer/6098869?hl=ko"
+heroImage: "/thumb/posts/err-ssl-protocol-error/card.png"
+images:
+  - id: "error"
+    src: "/posts/err-ssl-protocol-error/chrome-err-ssl-protocol-error-screen.webp"
+    alt: "한국어 크롬의 사이트에 보안 연결할 수 없음 화면. 잘못된 응답을 전송했습니다 아래에 ERR_SSL_PROTOCOL_ERROR가 보입니다."
+    caption: "오류 코드 줄을 확인합니다."
+    type: "capture"
+    badge: false
+  - id: "clear"
+    src: "/posts/err-ssl-protocol-error/chrome-clear-browsing-data-ssl.webp"
+    alt: "ERR_SSL_PROTOCOL_ERROR 해결을 위한 크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+    caption: "기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "proxy"
+    src: "/posts/err-ssl-protocol-error/chrome-system-proxy-settings-ssl.webp"
+    alt: "크롬 설정 시스템 화면. 왼쪽 시스템 메뉴와 컴퓨터 프록시 설정 열기 항목에 번호가 있습니다."
+    caption: "시스템을 누르고 컴퓨터 프록시 설정 열기를 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "version"
+    src: "/posts/err-ssl-protocol-error/chrome-about-version-ssl.webp"
+    alt: "크롬 설정의 Chrome 정보 화면. 버전 번호 줄에 번호 표시가 있습니다."
+    caption: "버전 줄에서 업데이트 상태를 봅니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0027"
+errorCode: "ERR_SSL_PROTOCOL_ERROR"
+reproduced: true
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "ERR_SSL_PROTOCOL_ERROR\n보안 연결할 수 없음"
+thumbSubtitle: "기록 삭제부터 확인"
+검색어: "ERR_SSL_PROTOCOL_ERROR"
+근거: ["F1"]
+---
+
+ERR_SSL_PROTOCOL_ERROR는 크롬과 사이트가 보안 연결(HTTPS)을 맺다가 실패했다는 뜻입니다. 저장된 기록, 프록시·VPN·백신, 주소 문제가 흔한 원인입니다.
+
+## 첫째 단계. 오류 코드와 다른 사이트 확인
+
+<Shot
+  id="error"
+  src="/posts/err-ssl-protocol-error/chrome-err-ssl-protocol-error-screen.webp"
+  alt="한국어 크롬의 사이트에 보안 연결할 수 없음 화면. 잘못된 응답을 전송했습니다 아래에 ERR_SSL_PROTOCOL_ERROR가 보입니다."
+  caption="오류 코드 줄을 확인합니다."
+  type="capture"
+  badge={false}
+/>
+
+제목은 사이트에 보안 연결할 수 없음이고, 그 아래 잘못된 응답을 전송했습니다와 ERR_SSL_PROTOCOL_ERROR가 보입니다.
+
+새로고침을 누릅니다. 그다음 평소 여는 다른 사이트를 엽니다. 휴대폰 데이터로 같은 주소도 열어 봅니다.
+
+다른 곳에서도 안 열리면 그 사이트의 보안 설정 문제일 수 있습니다. 잠시 뒤 다시 열거나 사이트 관리자에게 알립니다. 이 컴퓨터에서만 안 되면 아래 단계를 차례로 합니다.
+
+## 둘째 단계. 주소 확인
+
+공유기 관리 페이지, NAS, 회사 내부 장비처럼 주소를 직접 입력했다면 앞부분을 봅니다. 그 장비가 보안 연결을 쓰지 않으면 https:// 로 열 때 이 오류가 납니다.
+
+이런 내 장비 주소라면 https:// 를 http:// 로 바꿔 다시 엽니다. 은행·쇼핑몰 같은 일반 사이트는 바꾸지 말고 다음 단계로 갑니다.
+
+## 셋째 단계. 인터넷 사용 기록 삭제
+
+<Shot
+  id="clear"
+  src="/posts/err-ssl-protocol-error/chrome-clear-browsing-data-ssl.webp"
+  alt="ERR_SSL_PROTOCOL_ERROR 해결을 위한 크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+  caption="기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/clearBrowserData 를 엽니다. 더보기를 눌러 기간을 전체 기간으로 넓힙니다.
+
+쿠키 및 기타 사이트 데이터와 캐시된 이미지 및 파일을 선택합니다. 이 기기에서 삭제를 누릅니다. 쿠키를 지우면 로그인이 풀릴 수 있습니다.
+
+## 넷째 단계. 프록시·VPN·백신 확인
+
+<Shot
+  id="proxy"
+  src="/posts/err-ssl-protocol-error/chrome-system-proxy-settings-ssl.webp"
+  alt="크롬 설정 시스템 화면. 왼쪽 시스템 메뉴와 컴퓨터 프록시 설정 열기 항목에 번호가 있습니다."
+  caption="시스템을 누르고 컴퓨터 프록시 설정 열기를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/system 을 엽니다. 컴퓨터 프록시 설정 열기를 눌러 쓰지 않는 프록시가 켜져 있으면 끕니다.
+
+VPN을 쓰고 있다면 잠시 끕니다. 백신 프로그램에 HTTPS 보호나 HTTPS 검사 기능이 있으면 잠시 끄고 다시 엽니다. [Chrome 고객센터](https://support.google.com/chrome/answer/95669?hl=ko)도 이 기능이 크롬의 보안 연결을 방해할 수 있다고 안내합니다. 확인이 끝나면 백신은 다시 켭니다.
+
+## 다섯째 단계. 날짜와 시간 확인
+
+컴퓨터 시계가 틀리면 보안 연결이 실패할 수 있습니다. Windows는 설정, 시간 및 언어, 날짜 및 시간을 엽니다. 자동으로 시간 설정을 켜고 지금 동기화를 누릅니다.
+
+## 여섯째 단계. 크롬 업데이트
+
+<Shot
+  id="version"
+  src="/posts/err-ssl-protocol-error/chrome-about-version-ssl.webp"
+  alt="크롬 설정의 Chrome 정보 화면. 버전 번호 줄에 번호 표시가 있습니다."
+  caption="버전 줄에서 업데이트 상태를 봅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/help 를 엽니다. Chrome 정보에서 업데이트가 진행되면 끝날 때까지 기다립니다. 다시 시작이 보이면 누릅니다.
+
+그래도 같으면 설정, 설정 초기화에서 크롬을 기본값으로 되돌려 봅니다. 확장 프로그램이 꺼지고 설정이 초기화되니 마지막에 합니다.
+
+인증서 경고가 뜨면 [연결이 비공개로 설정되어 있지 않습니다](/chrome-cert-error/), 연결이 끊기는 코드면 [ERR_CONNECTION_RESET](/err-connection-reset/)을 봅니다.
+
+## 자주 묻는 질문
+
+다른 브라우저에서는 열리고 크롬만 안 되면 기록 삭제와 확장 프로그램 끄기를 먼저 합니다. 시크릿 창에서 열리면 확장 프로그램을 하나씩 꺼 봅니다.
+
+회사나 학교 네트워크에서만 뜨면 보안 장비나 프록시 정책 때문일 수 있습니다. 관리자에게 문의합니다.
