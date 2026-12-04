@@ -1,0 +1,132 @@
+---
+title: "ERR_TOO_MANY_REDIRECTS 해결, 리디렉션한 횟수가 너무 많을 때"
+description: "크롬에 ERR_TOO_MANY_REDIRECTS, 리디렉션한 횟수가 너무 많습니다가 뜨면 그 사이트 쿠키가 꼬인 경우가 많아요. 사이트 쿠키 삭제, 기록 삭제, 날짜·시간, 확장 프로그램 순서로 해결해요."
+date: "2026-12-04"
+updated: "2026-12-04"
+publishAt: "2026-12-04T14:34"
+draft: false
+category: "apps"
+tags: ["크롬", "ERR_TOO_MANY_REDIRECTS"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Chrome"
+appVersion: "156.0.8078.47"
+verification: "직접 재현·검증"
+verifiedDate: "2026-12-04"
+symptoms: "페이지가 작동하지 않습니다, ○○에서 리디렉션한 횟수가 너무 많습니다, ERR_TOO_MANY_REDIRECTS가 보입니다."
+quickAnswer: "오류가 난 사이트의 쿠키만 지우고 다시 여세요. 크롬 설정의 모든 사이트에서 사이트 이름을 검색한 뒤 휴지통을 누르면 됩니다."
+steps:
+  - title: "오류 코드 확인"
+    body: "페이지가 작동하지 않습니다 화면에서 어느 사이트인지와 ERR_TOO_MANY_REDIRECTS 코드를 봅니다."
+  - title: "그 사이트 쿠키 삭제"
+    body: "chrome://settings/content/all 에서 사이트 이름을 검색하고 휴지통을 누릅니다."
+  - title: "인터넷 사용 기록 삭제"
+    body: "그래도 안 되면 기간을 넓혀 쿠키와 캐시를 지웁니다."
+  - title: "날짜·시간 확인"
+    body: "컴퓨터 시계가 틀리면 자동 시간 설정을 켭니다."
+  - title: "확장 프로그램 끄기"
+    body: "시크릿 창에서 열어 보고, 열리면 확장 프로그램을 하나씩 끕니다."
+sources:
+  - title: "Chrome 고객센터, 일반적인 오류 메시지"
+    url: "https://support.google.com/chrome/answer/95669?hl=ko"
+heroImage: "/thumb/posts/err-too-many-redirects/card.png"
+images:
+  - id: "error"
+    src: "/posts/err-too-many-redirects/chrome-err-too-many-redirects-screen.webp"
+    alt: "한국어 크롬의 페이지가 작동하지 않습니다 화면. 리디렉션한 횟수가 너무 많습니다 문구 아래 ERR_TOO_MANY_REDIRECTS 코드와 쿠키 삭제해 보기 링크에 번호가 있습니다."
+    caption: "오류 코드를 확인하고 쿠키 삭제해 보기를 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "site"
+    src: "/posts/err-too-many-redirects/chrome-site-data-cookie-delete-redirects.webp"
+    alt: "ERR_TOO_MANY_REDIRECTS 해결을 위한 크롬 설정 모든 사이트 화면. 사이트 검색칸과 해당 사이트 쿠키 삭제 휴지통 버튼에 번호가 있습니다."
+    caption: "사이트 이름을 검색하고 휴지통을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "clear"
+    src: "/posts/err-too-many-redirects/chrome-clear-browsing-data-redirects.webp"
+    alt: "크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+    caption: "기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0029"
+errorCode: "ERR_TOO_MANY_REDIRECTS"
+reproduced: true
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "ERR_TOO_MANY_REDIRECTS\n리디렉션 횟수 초과"
+thumbSubtitle: "사이트 쿠키부터 삭제"
+검색어: "ERR_TOO_MANY_REDIRECTS"
+근거: ["F1"]
+---
+
+ERR_TOO_MANY_REDIRECTS는 사이트가 페이지를 이리저리 넘기다가 끝없이 돌고 있다는 뜻입니다. 대부분 그 사이트에 저장된 쿠키가 꼬여서 생기고, 쿠키만 지워도 바로 열립니다.
+
+## 첫째 단계. 오류 코드 확인
+
+<Shot
+  id="error"
+  src="/posts/err-too-many-redirects/chrome-err-too-many-redirects-screen.webp"
+  alt="한국어 크롬의 페이지가 작동하지 않습니다 화면. 리디렉션한 횟수가 너무 많습니다 문구 아래 ERR_TOO_MANY_REDIRECTS 코드와 쿠키 삭제해 보기 링크에 번호가 있습니다."
+  caption="오류 코드를 확인하고 쿠키 삭제해 보기를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+제목은 페이지가 작동하지 않습니다이고, 그 아래 ○○에서 리디렉션한 횟수가 너무 많습니다가 보입니다. ①의 코드가 ERR_TOO_MANY_REDIRECTS인지 확인합니다.
+
+②의 쿠키 삭제해 보기는 아래 둘째 단계와 같은 일을 하라는 안내입니다.
+
+## 둘째 단계. 그 사이트 쿠키 삭제
+
+<Shot
+  id="site"
+  src="/posts/err-too-many-redirects/chrome-site-data-cookie-delete-redirects.webp"
+  alt="ERR_TOO_MANY_REDIRECTS 해결을 위한 크롬 설정 모든 사이트 화면. 사이트 검색칸과 해당 사이트 쿠키 삭제 휴지통 버튼에 번호가 있습니다."
+  caption="사이트 이름을 검색하고 휴지통을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/content/all 을 엽니다. 오른쪽 위 검색칸 ①에 오류가 난 사이트 이름을 입력합니다.
+
+사이트 줄 오른쪽의 휴지통 ②를 누릅니다. 확인 창에서 삭제를 누릅니다. 그 사이트 로그인은 풀립니다.
+
+오류가 난 탭으로 돌아가 새로고침을 누릅니다. 대부분 여기서 해결됩니다.
+
+## 셋째 단계. 인터넷 사용 기록 삭제
+
+<Shot
+  id="clear"
+  src="/posts/err-too-many-redirects/chrome-clear-browsing-data-redirects.webp"
+  alt="크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+  caption="기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+그래도 같으면 주소창에 chrome://settings/clearBrowserData 를 엽니다. 더보기 ①을 눌러 기간을 전체 기간으로 넓힙니다.
+
+쿠키 및 기타 사이트 데이터와 캐시된 이미지 및 파일 ②를 선택합니다. 이 기기에서 삭제 ③을 누릅니다. 다른 사이트 로그인도 풀릴 수 있습니다.
+
+## 넷째 단계. 날짜·시간 확인
+
+컴퓨터 오른쪽 아래 시계가 실제 시각과 맞는지 봅니다. 틀리면 Windows 설정, 시간 및 언어, 날짜 및 시간에서 자동으로 시간 설정을 켭니다.
+
+시계가 틀리면 로그인 쿠키가 바로 만료된 것으로 처리돼 같은 페이지로 계속 돌아갈 수 있습니다.
+
+## 다섯째 단계. 확장 프로그램 끄기
+
+Ctrl + Shift + N으로 시크릿 창을 열고 같은 주소를 엽니다. 시크릿 창에서는 열리면 확장 프로그램이 원인일 수 있습니다.
+
+주소창에 chrome://extensions 를 열고 광고 차단, VPN, 보안 확장 프로그램을 하나씩 끈 뒤 다시 엽니다.
+
+모든 기기와 브라우저에서 똑같이 나오면 사이트 설정 문제입니다. 잠시 뒤 다시 열거나 운영자에게 알립니다. 오류 코드별 안내는 [Chrome 고객센터](https://support.google.com/chrome/answer/95669?hl=ko)에 있습니다.
+
+## 자주 묻는 질문
+
+내 사이트에서 이 오류가 나면 http와 https, www 주소끼리 서로 넘기도록 설정돼 있지 않은지 봅니다. 워드프레스 주소 설정이나 Cloudflare SSL 모드가 엇갈리면 자주 생깁니다.
+
+접속이 끊기는 다른 오류는 [ERR_CONNECTION_REFUSED](/err-connection-refused/), 보안 연결 오류는 [ERR_SSL_PROTOCOL_ERROR](/err-ssl-protocol-error/)를 봅니다.
