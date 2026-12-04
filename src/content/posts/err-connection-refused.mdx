@@ -1,0 +1,155 @@
+---
+title: "ERR_CONNECTION_REFUSED 해결, 연결을 거부했습니다 뜰 때"
+description: "크롬에 ERR_CONNECTION_REFUSED, 연결을 거부했습니다가 뜨면 상대 서버가 접속을 받지 않은 상태예요. 주소·포트 확인, 기록 삭제, 프록시·방화벽, 크롬 업데이트 순서로 해결해요."
+date: "2026-12-04"
+updated: "2026-12-04"
+publishAt: "2026-12-04T10:39"
+draft: false
+category: "apps"
+tags: ["크롬", "ERR_CONNECTION_REFUSED"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Chrome"
+appVersion: "156.0.8078.47"
+verification: "직접 재현·검증"
+verifiedDate: "2026-12-04"
+symptoms: "사이트에 연결할 수 없음, ○○에서 연결을 거부했습니다, ERR_CONNECTION_REFUSED가 보입니다."
+quickAnswer: "주소와 포트 번호가 맞는지 먼저 고치세요. 주소가 맞다면 크롬 쿠키·캐시를 지우고 VPN·프록시·백신 방화벽을 잠시 끈 뒤 다시 여세요."
+steps:
+  - title: "거부한 주소 확인"
+    body: "오류 화면에서 어느 주소가 연결을 거부했는지 보고, 다른 사이트와 다른 기기에서도 같은지 봅니다."
+  - title: "주소와 포트 고치기"
+    body: "오타, http와 https, 콜론 뒤 포트 번호를 확인합니다. localhost면 내 컴퓨터의 프로그램을 켭니다."
+  - title: "인터넷 사용 기록 삭제"
+    body: "더보기로 기간을 넓히고 쿠키와 캐시를 선택한 뒤 이 기기에서 삭제를 누릅니다."
+  - title: "프록시·VPN 확인"
+    body: "설정, 시스템에서 컴퓨터 프록시 설정 열기를 누르고 쓰지 않는 프록시와 VPN을 끕니다."
+  - title: "방화벽·백신 확인"
+    body: "백신의 웹 보호나 방화벽을 잠시 끄고 다시 엽니다."
+  - title: "크롬 업데이트"
+    body: "설정, Chrome 정보에서 업데이트하고 다시 시작을 누릅니다."
+sources:
+  - title: "Chrome 고객센터, 일반적인 오류 메시지"
+    url: "https://support.google.com/chrome/answer/95669?hl=ko"
+heroImage: "/thumb/posts/err-connection-refused/card.png"
+images:
+  - id: "error"
+    src: "/posts/err-connection-refused/chrome-err-connection-refused-screen.webp"
+    alt: "한국어 크롬의 사이트에 연결할 수 없음 화면. localhost에서 연결을 거부했습니다 문구와 ERR_CONNECTION_REFUSED 코드에 번호가 있습니다."
+    caption: "거부한 주소와 오류 코드를 확인합니다."
+    type: "capture"
+    badge: false
+  - id: "clear"
+    src: "/posts/err-connection-refused/chrome-clear-browsing-data-refused.webp"
+    alt: "ERR_CONNECTION_REFUSED 해결을 위한 크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+    caption: "기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "proxy"
+    src: "/posts/err-connection-refused/chrome-system-proxy-settings-refused.webp"
+    alt: "크롬 설정 시스템 화면. 왼쪽 시스템 메뉴와 컴퓨터 프록시 설정 열기 항목에 번호가 있습니다."
+    caption: "시스템을 누르고 컴퓨터 프록시 설정 열기를 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "version"
+    src: "/posts/err-connection-refused/chrome-about-version-refused.webp"
+    alt: "크롬 설정의 Chrome 정보 화면. 버전 번호 줄에 번호 표시가 있습니다."
+    caption: "버전 줄에서 업데이트 상태를 봅니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0028"
+errorCode: "ERR_CONNECTION_REFUSED"
+reproduced: true
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "ERR_CONNECTION_REFUSED\n연결을 거부했습니다"
+thumbSubtitle: "주소·포트부터 확인"
+검색어: "ERR_CONNECTION_REFUSED"
+근거: ["F1"]
+---
+
+ERR_CONNECTION_REFUSED는 크롬이 사이트 서버에 접속을 시도했지만 서버 쪽에서 거절했다는 뜻입니다. 주소나 포트가 틀렸거나, 서버가 꺼져 있거나, 프록시·방화벽이 막는 경우가 흔합니다.
+
+## 첫째 단계. 거부한 주소 확인
+
+<Shot
+  id="error"
+  src="/posts/err-connection-refused/chrome-err-connection-refused-screen.webp"
+  alt="한국어 크롬의 사이트에 연결할 수 없음 화면. localhost에서 연결을 거부했습니다 문구와 ERR_CONNECTION_REFUSED 코드에 번호가 있습니다."
+  caption="거부한 주소와 오류 코드를 확인합니다."
+  type="capture"
+  badge={false}
+/>
+
+제목은 사이트에 연결할 수 없음이고, 그 아래 ○○에서 연결을 거부했습니다와 ERR_CONNECTION_REFUSED가 보입니다. ①에 나온 주소가 문제의 주소입니다.
+
+새로고침을 누릅니다. 그다음 평소 여는 다른 사이트를 엽니다. 휴대폰 데이터로 같은 주소도 열어 봅니다.
+
+다른 기기에서도 안 열리면 그 사이트 서버가 멈춘 상태일 가능성이 큽니다. 잠시 뒤 다시 열거나 사이트 운영자에게 알립니다. 이 컴퓨터에서만 안 되면 아래 단계를 차례로 합니다.
+
+## 둘째 단계. 주소와 포트 고치기
+
+주소창의 주소를 한 글자씩 봅니다. 오타가 있으면 고칩니다.
+
+주소 끝에 콜론(:)과 숫자가 붙어 있으면 그 숫자가 포트 번호입니다. 안내받은 번호와 같은지 확인합니다. https:// 로 안 열리면 http:// 로도 열어 봅니다.
+
+localhost 주소는 내 컴퓨터를 뜻합니다. 그 주소를 쓰는 프로그램(개발 서버, 공유기 앱, 인증 프로그램 등)이 꺼져 있으면 이 오류가 납니다. 해당 프로그램을 다시 실행한 뒤 새로고침합니다.
+
+## 셋째 단계. 인터넷 사용 기록 삭제
+
+<Shot
+  id="clear"
+  src="/posts/err-connection-refused/chrome-clear-browsing-data-refused.webp"
+  alt="ERR_CONNECTION_REFUSED 해결을 위한 크롬 인터넷 사용 기록 삭제 창. 더보기, 쿠키와 캐시 항목, 이 기기에서 삭제 버튼에 번호가 있습니다."
+  caption="기간을 넓히고 쿠키와 캐시를 고른 뒤 이 기기에서 삭제를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/clearBrowserData 를 엽니다. 더보기를 눌러 기간을 전체 기간으로 넓힙니다.
+
+쿠키 및 기타 사이트 데이터와 캐시된 이미지 및 파일을 선택합니다. 이 기기에서 삭제를 누릅니다. 쿠키를 지우면 로그인이 풀릴 수 있습니다.
+
+## 넷째 단계. 프록시·VPN 확인
+
+<Shot
+  id="proxy"
+  src="/posts/err-connection-refused/chrome-system-proxy-settings-refused.webp"
+  alt="크롬 설정 시스템 화면. 왼쪽 시스템 메뉴와 컴퓨터 프록시 설정 열기 항목에 번호가 있습니다."
+  caption="시스템을 누르고 컴퓨터 프록시 설정 열기를 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/system 을 엽니다. 컴퓨터 프록시 설정 열기를 누릅니다.
+
+쓰지 않는 프록시가 켜져 있으면 끕니다. VPN 프로그램을 쓰고 있다면 잠시 끄고 다시 엽니다.
+
+## 다섯째 단계. 방화벽·백신 확인
+
+백신 프로그램의 웹 보호나 방화벽 기능을 잠시 끕니다. 그리고 같은 주소를 다시 엽니다.
+
+열리면 백신 설정에서 그 사이트를 예외로 추가합니다. 확인이 끝나면 백신은 다시 켭니다. 회사나 학교 네트워크라면 관리자에게 문의합니다.
+
+## 여섯째 단계. 크롬 업데이트
+
+<Shot
+  id="version"
+  src="/posts/err-connection-refused/chrome-about-version-refused.webp"
+  alt="크롬 설정의 Chrome 정보 화면. 버전 번호 줄에 번호 표시가 있습니다."
+  caption="버전 줄에서 업데이트 상태를 봅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/help 를 엽니다. Chrome 정보에서 업데이트가 진행되면 끝날 때까지 기다립니다. 다시 시작이 보이면 누릅니다.
+
+연결이 끊기는 코드면 [ERR_CONNECTION_RESET](/err-connection-reset/), 보안 연결 오류면 [ERR_SSL_PROTOCOL_ERROR](/err-ssl-protocol-error/)를 봅니다. 오류 코드별 안내는 [Chrome 고객센터](https://support.google.com/chrome/answer/95669?hl=ko)에도 있습니다.
+
+## 자주 묻는 질문
+
+한 사이트만 거부되고 다른 사이트는 잘 열리면 대부분 그 사이트 서버 문제입니다. 다른 기기에서도 같다면 기다리는 수밖에 없습니다.
+
+시크릿 창에서는 열리면 확장 프로그램이 원인일 수 있습니다. chrome://extensions 에서 하나씩 꺼 봅니다.

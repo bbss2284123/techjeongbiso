@@ -1,0 +1,6 @@
+facts:
+  - id: F1
+    value: "ERR_CONNECTION_REFUSED"
+    source: "https://support.google.com/chrome/answer/95669?hl=ko"
+    checkedAt: "2026-12-04"
+    note: "Chrome 고객센터 '일반적인 오류 메시지'. 오류 화면은 크롬 156.0.8078.47(한국어)에서 꺼진 로컬 포트 http://localhost:3000/ 을 열어 재현: 사이트에 연결할 수 없음 / localhost에서 연결을 거부했습니다 / ERR_CONNECTION_REFUSED. 설정 화면(clearBrowserData, system, help)도 같은 크롬에서 캡처."
