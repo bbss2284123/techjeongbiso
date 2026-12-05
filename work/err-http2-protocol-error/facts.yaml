@@ -1,0 +1,6 @@
+facts:
+  - id: F1
+    value: "ERR_HTTP2_PROTOCOL_ERROR"
+    source: "https://support.google.com/chrome/answer/6098869?hl=ko"
+    checkedAt: "2026-12-05"
+    note: "Chrome 고객센터 '연결 및 로드 오류 해결하기'. 원인: 방화벽·바이러스 백신, 쿠키·확장 프로그램, 서버 다운타임. 단계: 확장 프로그램 확인, 인터넷 사용 기록(쿠키·캐시) 삭제. 오류 화면은 크롬 156.0.8078.47(한국어)에서 HTTP/2 스트림을 PROTOCOL_ERROR로 끊는 로컬 서버를 열어 재현: 사이트에 연결할 수 없음 / ERR_HTTP2_PROTOCOL_ERROR. 설정 화면(clearBrowserData, system, help)도 같은 크롬에서 캡처."
