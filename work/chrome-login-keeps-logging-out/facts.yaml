@@ -1,0 +1,6 @@
+facts:
+  - id: F1
+    value: "크롬 로그인 풀림"
+    source: "https://support.google.com/chrome/answer/95647?hl=ko"
+    checkedAt: "2026-12-06"
+    note: "Chrome 고객센터 '쿠키 삭제, 허용, 관리하기'. 쿠키로 사이트 로그인 상태를 유지하며 쿠키를 삭제하면 로그아웃될 수 있음. 메뉴: 설정 > 개인 정보 보호 및 보안 > 서드 파티 쿠키. 기기 내 사이트 데이터 화면(chrome://settings/content/siteData)의 '창을 전부 닫으면 사이트에서 기기에 저장한 데이터 삭제' 문구와 '닫으면 대부분의 사이트에서 로그아웃됩니다' 설명은 크롬 156.0.8078.47(한국어)에서 해당 옵션을 켜고 캡처. privacy·cookies 화면도 같은 크롬에서 캡처."
