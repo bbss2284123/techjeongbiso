@@ -1,0 +1,11 @@
+facts:
+  - id: F1
+    value: "156.0.8078.47"
+    source: "https://support.google.com/chrome/answer/6098869?hl=ko"
+    checkedAt: "2026-12-06"
+    note: "이번 화면에 쓴 한국어 Chrome 버전. 탭 비정상 종료 '앗, 이런!' 화면(chrome://crash 실제 캡처, 오류 코드 줄은 Windows 표기 STATUS_STACK_BUFFER_OVERRUN으로 재현), Chrome 정보, 시크릿 창, 시스템 그래픽 가속, 설정 초기화 화면 확인."
+  - id: F2
+    value: "설정을 기본값으로 복원"
+    source: "https://support.google.com/chrome/answer/3296214?hl=ko"
+    checkedAt: "2026-12-06"
+    note: "chrome://settings/reset → 설정을 기본값으로 복원 → 설정 초기화. 확장 프로그램 사용 중지, 시작 페이지·검색엔진 초기화, 북마크·기록·저장된 비밀번호는 유지."

@@ -1,0 +1,175 @@
+---
+title: "크롬 오류 코드 STATUS_STACK_BUFFER_OVERRUN 해결 순서"
+description: "크롬 오류 코드 STATUS_STACK_BUFFER_OVERRUN은 탭이 메모리를 잘못 써서 강제로 닫힐 때 뜹니다. 크롬 업데이트, 시크릿 창 확인, 그래픽 가속 끄기, 설정 초기화 순서로 해결하세요."
+date: "2026-12-06"
+updated: "2026-12-06"
+publishAt: "2026-12-06T14:24"
+draft: false
+category: "apps"
+tags: ["크롬", "STATUS_STACK_BUFFER_OVERRUN", "앗 이런"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Google Chrome"
+appVersion: "156.0.8078.47"
+verification: "공식 문서 확인"
+verifiedDate: "2026-12-06"
+symptoms: "페이지를 열면 '앗, 이런!' 화면이 뜨고, 오류 코드 줄에 STATUS_STACK_BUFFER_OVERRUN이 적혀 있습니다."
+quickAnswer: "주소창에 chrome://settings/help 를 넣어 크롬을 최신 버전으로 올리고 '다시 시작'을 누르세요. 그래도 뜨면 백신 프로그램을 잠시 끄고 열어 보세요."
+steps:
+  - title: "크롬 업데이트하고 다시 시작하기"
+    body: "chrome://settings/help 에서 업데이트를 받고 다시 시작을 누릅니다."
+  - title: "시크릿 창에서 열어 보기"
+    body: "Ctrl + Shift + N으로 시크릿 창을 열고 같은 페이지를 엽니다."
+  - title: "그래픽 가속 끄기"
+    body: "chrome://settings/system 에서 '가능한 경우 그래픽 가속 사용'을 끄고 다시 시작을 누릅니다."
+  - title: "크롬 설정 초기화하기"
+    body: "chrome://settings/reset 에서 '설정을 기본값으로 복원'을 누르고 '설정 초기화'를 누릅니다."
+sources:
+  - title: "Chrome 고객센터, Chrome의 연결 및 로드 오류 해결하기"
+    url: "https://support.google.com/chrome/answer/6098869?hl=ko"
+  - title: "Chrome 고객센터, Chrome 설정을 기본값으로 되돌리기"
+    url: "https://support.google.com/chrome/answer/3296214?hl=ko"
+heroImage: "/thumb/posts/chrome-status-stack-buffer-overrun/card.png"
+images:
+  - id: "symptom"
+    src: "/posts/chrome-status-stack-buffer-overrun/chrome-status-stack-buffer-overrun-screen.webp"
+    alt: "크롬 앗 이런 화면에서 제목과 STATUS_STACK_BUFFER_OVERRUN 오류 코드 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "'앗, 이런!' 아래 오류 코드 줄에 STATUS_STACK_BUFFER_OVERRUN이 보입니다."
+    type: "capture"
+    badge: false
+  - id: "update"
+    src: "/posts/chrome-status-stack-buffer-overrun/chrome-update-check-stack-buffer-overrun.webp"
+    alt: "크롬 STATUS_STACK_BUFFER_OVERRUN 해결을 위해 설정 왼쪽 아래 Chrome 정보 메뉴와 오른쪽 버전 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "왼쪽 'Chrome 정보'를 누르고 버전 줄을 봅니다."
+    type: "capture"
+    badge: false
+  - id: "incognito"
+    src: "/posts/chrome-status-stack-buffer-overrun/chrome-incognito-test-stack-buffer-overrun.webp"
+    alt: "크롬 시크릿 창에서 오른쪽 위 시크릿 모드 표시와 시크릿 모드로 전환됨 문구에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "시크릿 창이 열리면 오류가 난 페이지 주소를 넣습니다."
+    type: "capture"
+    badge: false
+  - id: "gpu"
+    src: "/posts/chrome-status-stack-buffer-overrun/chrome-hardware-acceleration-off-stack-buffer-overrun.webp"
+    alt: "크롬 설정 시스템 메뉴에서 가능한 경우 그래픽 가속 사용 스위치가 꺼지고 다시 시작 버튼이 나온 곳에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "스위치를 끄고 '다시 시작'을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "reset"
+    src: "/posts/chrome-status-stack-buffer-overrun/chrome-reset-settings-stack-buffer-overrun.webp"
+    alt: "크롬 설정 왼쪽 설정 초기화 메뉴와 오른쪽 설정을 기본값으로 복원 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "왼쪽 '설정 초기화'를 누르고 '설정을 기본값으로 복원'을 누릅니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0033"
+reproduced: false
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "크롬 STATUS_STACK_\nBUFFER_OVERRUN 해결"
+thumbSubtitle: "화면 보며 따라하기"
+검색어: "크롬 오류 코드 STATUS_STACK_BUFFER_OVERRUN"
+근거: ["F1", "F2"]
+---
+
+크롬 오류 코드 STATUS_STACK_BUFFER_OVERRUN은 탭이 메모리를 정해진 범위 밖으로 쓰려다 크롬이 그 탭을 막고 닫을 때 뜹니다. 크롬을 최신 버전으로 올리고 다시 시작하면 대부분 풀립니다.
+
+## 증상
+
+<Shot
+  id="symptom"
+  src="/posts/chrome-status-stack-buffer-overrun/chrome-status-stack-buffer-overrun-screen.webp"
+  alt="크롬 앗 이런 화면에서 제목과 STATUS_STACK_BUFFER_OVERRUN 오류 코드 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="'앗, 이런!' 아래 오류 코드 줄에 STATUS_STACK_BUFFER_OVERRUN이 보입니다."
+  type="capture"
+  badge={false}
+/>
+
+페이지가 열리다가 '앗, 이런!' 화면으로 바뀝니다. '오류 코드' 줄에 STATUS_STACK_BUFFER_OVERRUN이 적혀 있습니다. 새로고침을 눌러도 다시 같은 화면이 뜹니다.
+
+## 원인
+
+크롬 버전에 남은 버그가 가장 흔한 원인입니다. 백신이나 보안 프로그램이 크롬 안에 끼어들 때도 자주 뜹니다. 확장 프로그램 충돌, 그래픽 카드 드라이버와 맞지 않는 그래픽 가속도 원인이 됩니다.
+
+## 첫째 단계. 크롬 업데이트하고 다시 시작하기
+
+<Shot
+  id="update"
+  src="/posts/chrome-status-stack-buffer-overrun/chrome-update-check-stack-buffer-overrun.webp"
+  alt="크롬 STATUS_STACK_BUFFER_OVERRUN 해결을 위해 설정 왼쪽 아래 Chrome 정보 메뉴와 오른쪽 버전 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="왼쪽 'Chrome 정보'를 누르고 버전 줄을 봅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/help 를 입력하고 Enter를 누릅니다. 'Chrome 정보' 화면이 열립니다.
+
+업데이트가 있으면 크롬이 알아서 받습니다. 다 받으면 '다시 시작' 버튼이 뜹니다. 그 버튼을 누릅니다.
+
+'최신 버전입니다'라고만 나오면 크롬 창을 모두 닫고 다시 엽니다. 그리고 그 페이지를 다시 엽니다.
+
+## 둘째 단계. 시크릿 창에서 열어 보기
+
+<Shot
+  id="incognito"
+  src="/posts/chrome-status-stack-buffer-overrun/chrome-incognito-test-stack-buffer-overrun.webp"
+  alt="크롬 시크릿 창에서 오른쪽 위 시크릿 모드 표시와 시크릿 모드로 전환됨 문구에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="시크릿 창이 열리면 오류가 난 페이지 주소를 넣습니다."
+  type="capture"
+  badge={false}
+/>
+
+키보드에서 Ctrl + Shift + N을 누릅니다. 검은 시크릿 창이 열립니다.
+
+오류가 났던 페이지 주소를 넣고 엽니다. 시크릿 창에서는 확장 프로그램이 꺼진 채로 열립니다.
+
+시크릿 창에서 잘 열리면 확장 프로그램이 원인입니다. 주소창에 chrome://extensions 를 입력합니다. 확장 프로그램 스위치를 모두 끄고 다시 열어 봅니다. 괜찮으면 하나씩 켜면서 문제인 것을 찾아 지웁니다.
+
+## 셋째 단계. 그래픽 가속 끄기
+
+<Shot
+  id="gpu"
+  src="/posts/chrome-status-stack-buffer-overrun/chrome-hardware-acceleration-off-stack-buffer-overrun.webp"
+  alt="크롬 설정 시스템 메뉴에서 가능한 경우 그래픽 가속 사용 스위치가 꺼지고 다시 시작 버튼이 나온 곳에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="스위치를 끄고 '다시 시작'을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/system 을 입력하고 Enter를 누릅니다. 왼쪽에서 '시스템'이 선택된 화면이 열립니다.
+
+'가능한 경우 그래픽 가속 사용' 스위치를 눌러 끕니다. 옆에 '다시 시작' 버튼이 뜹니다. 그 버튼을 누릅니다.
+
+크롬이 다시 열리면 그 페이지를 엽니다. 동영상이 버벅이면 나중에 스위치를 다시 켭니다.
+
+## 넷째 단계. 크롬 설정 초기화하기
+
+<Shot
+  id="reset"
+  src="/posts/chrome-status-stack-buffer-overrun/chrome-reset-settings-stack-buffer-overrun.webp"
+  alt="크롬 설정 왼쪽 설정 초기화 메뉴와 오른쪽 설정을 기본값으로 복원 줄에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="왼쪽 '설정 초기화'를 누르고 '설정을 기본값으로 복원'을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/reset 을 입력하고 Enter를 누릅니다. '설정을 기본값으로 복원'을 누릅니다.
+
+작은 창이 뜨면 '설정 초기화' 버튼을 누릅니다. 확장 프로그램은 꺼지고 시작 페이지와 검색엔진이 처음 상태로 돌아갑니다. 북마크와 저장된 비밀번호는 그대로 남습니다.
+
+## 그래도 안 되면
+
+백신이나 보안 프로그램을 잠시 끄고 크롬을 다시 엽니다. 오류가 사라지면 그 프로그램을 최신 버전으로 올리거나, 설정에서 크롬을 예외로 등록합니다. 확인이 끝나면 백신은 다시 켭니다.
+
+컴퓨터를 다시 시작하고, Windows 업데이트와 그래픽 카드 드라이버도 최신으로 올립니다.
+
+오류 코드 줄에 다른 코드가 보이면 [크롬 STATUS_BREAKPOINT 해결](/chrome-status-breakpoint/), [크롬 STATUS_ACCESS_VIOLATION 해결 순서](/chrome-status-access-violation/), [크롬 Out of Memory 해결 순서](/chrome-out-of-memory/)를 봅니다.
+
+## 자주 묻는 질문
+
+해킹이나 바이러스인가요? 대부분은 아닙니다. 크롬이 위험한 동작을 막으려고 탭을 닫은 것입니다. 걱정되면 백신으로 검사를 한 번 해 봅니다.
+
+특정 사이트에서만 뜨면 어떻게 하나요? 시크릿 창과 다른 브라우저에서 열어 봅니다. 둘 다 안 되면 그 사이트 문제일 수 있으니 잠시 뒤 다시 엽니다.
+
+크롬을 지우고 다시 깔아야 하나요? 위 단계를 다 해도 계속 뜰 때만 해 봅니다. 북마크는 구글 계정 동기화를 켜 두면 남습니다.
