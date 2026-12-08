@@ -1,0 +1,129 @@
+---
+title: "크롬 업데이트 되돌리기, 이전 버전으로 돌아갈 수 있나요"
+description: "크롬 업데이트 되돌리기는 일반 PC 크롬 설정에는 없습니다. 이전 버전으로 돌아가는 공식 방법은 회사·학교 관리자용뿐이라, 업데이트 뒤 생긴 문제는 그래픽 가속 끄기와 설정 초기화로 먼저 해결합니다."
+date: "2026-12-08"
+updated: "2026-12-08"
+publishAt: "2026-12-08T10:34"
+draft: false
+category: "apps"
+tags: ["크롬", "크롬 업데이트 되돌리기"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Chrome"
+appVersion: "156.0.8078.47"
+verification: "직접 재현·검증"
+verifiedDate: "2026-12-08"
+symptoms: "크롬이 업데이트된 뒤 화면이 깨지거나 느려지고, 쓰던 사이트가 이상해서 예전 버전으로 돌리고 싶습니다."
+quickAnswer: "개인 PC 크롬에는 이전 버전으로 되돌리는 버튼이 없습니다. 설정 > 시스템에서 '가능한 경우 그래픽 가속 사용'을 끄고, 그래도 이상하면 설정 > 설정 초기화를 누르세요."
+steps:
+  - title: "지금 버전 확인"
+    body: "주소창에 chrome://settings/help 를 넣고 버전을 확인합니다."
+  - title: "그래픽 가속 끄기"
+    body: "chrome://settings/system 에서 '가능한 경우 그래픽 가속 사용'을 끄고 다시 시작합니다."
+  - title: "설정 초기화"
+    body: "chrome://settings/reset 에서 '설정을 기본값으로 복원'을 누르고 '설정 초기화'를 누릅니다."
+sources:
+  - title: "Chrome Enterprise 고객센터, Chrome 버전 다운그레이드하기(Windows)"
+    url: "https://support.google.com/chrome/a/answer/7125792?hl=ko"
+heroImage: "/thumb/posts/chrome-update-rollback/card.png"
+images:
+  - id: "version"
+    src: "/posts/chrome-update-rollback/chrome-version-check-before-rollback.webp"
+    alt: "크롬 업데이트 되돌리기 전에 chrome://settings/help 주소와 Chrome 정보의 버전 줄에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "주소창에 chrome://settings/help 를 넣으면 지금 버전이 나옵니다."
+    type: "capture"
+    badge: false
+  - id: "gpu"
+    src: "/posts/chrome-update-rollback/chrome-hardware-acceleration-after-update.webp"
+    alt: "크롬 업데이트 후 문제가 생겼을 때 설정 왼쪽 시스템 메뉴와 '가능한 경우 그래픽 가속 사용' 스위치에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "'시스템'을 누르고 '가능한 경우 그래픽 가속 사용' 스위치를 끕니다."
+    type: "capture"
+    badge: false
+  - id: "reset"
+    src: "/posts/chrome-update-rollback/chrome-reset-settings-instead-of-rollback.webp"
+    alt: "크롬 업데이트 되돌리기 대신 쓰는 설정 초기화 메뉴와 '설정을 재설정하시겠습니까?' 창의 설정 초기화 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "'설정 초기화'를 누르면 북마크·방문 기록·비밀번호는 그대로 두고 설정만 처음으로 돌아갑니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0034"
+reproduced: true
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "크롬 업데이트\n되돌리기"
+thumbSubtitle: "이전 버전 대신 할 것"
+검색어: "크롬 업데이트 되돌리기"
+근거: ["F1"]
+---
+
+크롬 업데이트 되돌리기는 개인 PC 크롬 설정에는 없는 기능입니다. 업데이트 뒤 생긴 문제는 대부분 그래픽 가속 끄기나 설정 초기화로 풀립니다.
+
+## 증상
+
+크롬이 자동으로 업데이트된 뒤 화면이 깜빡이거나 글자가 깨집니다. 영상이 끊기거나, 잘 되던 사이트가 이상하게 보이기도 합니다. 그래서 예전 버전으로 돌아가고 싶어집니다.
+
+## 원인
+
+크롬에는 '이전 버전으로 되돌리기' 버튼이 없습니다. Google이 안내하는 다운그레이드는 회사·학교에서 관리하는 Windows PC용 관리자 방법뿐입니다.
+
+[Chrome Enterprise 고객센터](https://support.google.com/chrome/a/answer/7125792?hl=ko)도 다운그레이드하면 사용자 프로필과 캐시 데이터가 모두 삭제된다고 안내합니다. 인터넷에 도는 옛날 설치 파일은 보안 문제가 고쳐지지 않은 버전이라 쓰지 않는 것이 좋습니다.
+
+업데이트 뒤 문제는 새 버전과 그래픽 카드 설정이 맞지 않거나, 예전 설정·확장 프로그램이 충돌해서 생기는 경우가 많습니다. 아래 순서대로 하면 버전을 바꾸지 않고 해결할 수 있습니다.
+
+## 첫째 단계. 지금 버전 확인
+
+<Shot
+  id="version"
+  src="/posts/chrome-update-rollback/chrome-version-check-before-rollback.webp"
+  alt="크롬 업데이트 되돌리기 전에 chrome://settings/help 주소와 Chrome 정보의 버전 줄에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="주소창에 chrome://settings/help 를 넣으면 지금 버전이 나옵니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/help 를 입력하고 Enter를 누릅니다.
+
+'버전' 줄의 숫자를 적어 둡니다. 새 업데이트가 있으면 이 화면에서 바로 설치되고 '다시 시작' 버튼이 나옵니다. 최신 버전으로 문제가 고쳐지는 경우도 있으니 버튼이 보이면 누릅니다.
+
+## 둘째 단계. 그래픽 가속 끄기
+
+<Shot
+  id="gpu"
+  src="/posts/chrome-update-rollback/chrome-hardware-acceleration-after-update.webp"
+  alt="크롬 업데이트 후 문제가 생겼을 때 설정 왼쪽 시스템 메뉴와 '가능한 경우 그래픽 가속 사용' 스위치에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="'시스템'을 누르고 '가능한 경우 그래픽 가속 사용' 스위치를 끕니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/system 을 입력하고 Enter를 누릅니다.
+
+'가능한 경우 그래픽 가속 사용' 스위치를 눌러 끕니다.
+
+옆에 나오는 '다시 시작' 버튼을 누릅니다. 화면 깜빡임, 검은 화면, 글자 깨짐은 이 단계에서 많이 사라집니다.
+
+## 셋째 단계. 설정 초기화
+
+<Shot
+  id="reset"
+  src="/posts/chrome-update-rollback/chrome-reset-settings-instead-of-rollback.webp"
+  alt="크롬 업데이트 되돌리기 대신 쓰는 설정 초기화 메뉴와 '설정을 재설정하시겠습니까?' 창의 설정 초기화 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="'설정 초기화'를 누르면 북마크·방문 기록·비밀번호는 그대로 두고 설정만 처음으로 돌아갑니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 chrome://settings/reset 을 입력하고 Enter를 누릅니다.
+
+'설정을 기본값으로 복원'을 누릅니다.
+
+창이 뜨면 '설정 초기화'를 누릅니다. 시작 페이지, 검색엔진, 확장 프로그램 사용이 처음 상태로 돌아갑니다. 북마크, 방문 기록, 저장된 비밀번호는 그대로 남습니다.
+
+다시 쓰고 싶은 확장 프로그램은 chrome://extensions 에서 하나씩 켜 봅니다. 켰을 때 문제가 다시 생기는 확장 프로그램은 꺼 둡니다.
+
+## 그래도 안 될 때
+
+크롬을 삭제한 뒤 공식 사이트에서 최신 버전을 다시 설치합니다. 설치 오류가 나면 [크롬 업데이트 오류 해결](/chrome-update-error/) 글을 함께 보세요.
+
+회사 PC라면 다운그레이드는 IT 관리자에게 요청해야 합니다.
