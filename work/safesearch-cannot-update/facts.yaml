@@ -1,0 +1,6 @@
+facts:
+  - id: F1
+    value: "세이프서치 설정을 업데이트할 수 없습니다"
+    source: "https://support.google.com/websearch/answer/510?hl=ko"
+    checkedAt: "2026-12-08"
+    note: "Google 검색 고객센터 '세이프서치로 Google 검색의 보안 강화하기': 현지 법규에 따라 설정 변경에 로그인·성인 인증이 필요할 수 있고, 부모(Family Link)·학교·기기/네트워크 관리자가 '필터'로 잠글 수 있으며 자물쇠가 보이면 잠긴 것. google.com/safesearch?hl=ko 페이지 원문(2026-12-08 수집, Chrome 156.0.8078.47 한국어로 렌더링): '현재 세이프서치 설정을 업데이트할 수 없습니다.', '이 설정에 대한 전체 액세스 권한이 없습니다. 연령을 확인하지 않으면 검색결과에서 음란물이 계속 숨겨집니다.', 자세히 알아보기 → ageverification.google.co.kr(로그인 필요)."

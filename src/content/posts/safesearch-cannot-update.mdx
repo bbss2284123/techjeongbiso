@@ -1,0 +1,158 @@
+---
+title: "현재 세이프서치 설정을 업데이트할 수 없습니다 해결"
+description: "'현재 세이프서치 설정을 업데이트할 수 없습니다'는 로그인·연령 확인이 안 된 상태라 뜹니다. 로그인 후 연령 확인을 마치면 바뀌고, 그래도 잠기면 관리자가 막은 것입니다."
+date: "2026-12-08"
+updated: "2026-12-08"
+publishAt: "2026-12-08T14:34"
+draft: false
+category: "apps"
+tags: ["구글", "세이프서치", "현재 설정을 업데이트할 수 없습니다"]
+kind: "error-fix"
+device: "컴퓨터의 Chrome"
+os: "한국어 화면"
+app: "Chrome"
+appVersion: "156.0.8078.47"
+verification: "직접 재현·검증"
+verifiedDate: "2026-12-08"
+symptoms: "구글 세이프서치 설정에서 '사용 안함'을 누르면 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다'가 뜨고 설정이 그대로입니다."
+quickAnswer: "세이프서치 화면 오른쪽 위 '로그인'을 눌러 Google 계정에 로그인하고, 안내 상자의 '자세히 알아보기'에서 연령 확인을 마친 뒤 '사용 안함'을 다시 누르세요."
+steps:
+  - title: "로그인 누르기"
+    body: "세이프서치 설정 화면 오른쪽 위 '로그인'을 누릅니다."
+  - title: "계정 로그인"
+    body: "이메일 또는 휴대전화를 넣고 '다음'을 누릅니다."
+  - title: "연령 확인 후 다시 선택"
+    body: "안내 상자의 '자세히 알아보기'에서 연령 확인을 마치고 '사용 안함'을 다시 누릅니다."
+sources:
+  - title: "Google 검색 고객센터, 세이프서치로 Google 검색의 보안 강화하기"
+    url: "https://support.google.com/websearch/answer/510?hl=ko"
+heroImage: "/thumb/posts/safesearch-cannot-update/card.png"
+images:
+  - id: "error"
+    src: "/posts/safesearch-cannot-update/safesearch-cannot-update-error.webp"
+    alt: "구글 세이프서치 설정에서 사용 안함을 눌렀을 때 화면 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다' 알림이 뜬 모습에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "'사용 안함'을 눌러도 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다'가 뜹니다."
+    type: "capture"
+    badge: false
+  - id: "login"
+    src: "/posts/safesearch-cannot-update/safesearch-cannot-update-login.webp"
+    alt: "세이프서치 설정을 업데이트할 수 없을 때 오른쪽 위 로그인 버튼과 '이 설정에 대한 전체 액세스 권한이 없습니다' 안내 상자에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "로그인하지 않으면 '이 설정에 대한 전체 액세스 권한이 없습니다'가 보입니다. 오른쪽 위 '로그인'을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "account"
+    src: "/posts/safesearch-cannot-update/safesearch-cannot-update-google-login.webp"
+    alt: "세이프서치 설정 변경을 위한 Google 로그인 화면의 이메일 또는 휴대전화 입력칸과 다음 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "이메일 또는 휴대전화를 넣고 '다음'을 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "age"
+    src: "/posts/safesearch-cannot-update/safesearch-cannot-update-age-verify.webp"
+    alt: "현재 세이프서치 설정을 업데이트할 수 없을 때 누르는 안내 상자의 자세히 알아보기 링크와 사용 안함 항목에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+    caption: "'자세히 알아보기'를 눌러 연령 확인을 마친 뒤 '사용 안함'을 다시 누릅니다."
+    type: "capture"
+    badge: false
+  - id: "admin"
+    src: "/posts/safesearch-cannot-update/safesearch-cannot-update-locked-by-admin.webp"
+    alt: "세이프서치 자세히 알아보기를 펼친 화면에서 계정, 기기 또는 네트워크 관리자가 세이프서치를 제어한다는 문장에 주황색 상자와 파란 번호가 표시되어 있습니다."
+    caption: "'세이프서치 자세히 알아보기'를 펼치면 관리자가 막을 수 있다는 안내가 나옵니다."
+    type: "capture"
+    badge: false
+featured: false
+articleId: "tech-0035"
+reproduced: true
+dataLossRisk: false
+recheckRequired: false
+thumbTitle: "세이프서치 설정을\n업데이트할 수 없습니다"
+thumbSubtitle: "로그인·연령 확인 순서"
+검색어: "세이프서치 설정을 업데이트할 수 없습니다"
+근거: ["F1"]
+---
+
+'현재 세이프서치 설정을 업데이트할 수 없습니다'는 로그인이나 연령 확인이 안 된 상태에서 세이프서치를 바꾸려 할 때 뜹니다. 로그인하고 연령 확인을 마치면 대부분 바로 바뀝니다.
+
+## 증상
+
+<Shot
+  id="error"
+  src="/posts/safesearch-cannot-update/safesearch-cannot-update-error.webp"
+  alt="구글 세이프서치 설정에서 사용 안함을 눌렀을 때 화면 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다' 알림이 뜬 모습에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="'사용 안함'을 눌러도 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다'가 뜹니다."
+  type="capture"
+  badge={false}
+/>
+
+구글 세이프서치 설정에서 '사용 안함'이나 '흐리게 처리'를 누릅니다. 그러면 화면 아래에 '현재 세이프서치 설정을 업데이트할 수 없습니다'가 뜨고 선택이 원래대로 돌아갑니다.
+
+## 원인
+
+한국에서는 법에 따라 세이프서치를 바꾸려면 Google 계정 로그인과 연령 확인이 필요합니다. 로그인하지 않으면 설정 화면에 '이 설정에 대한 전체 액세스 권한이 없습니다. 연령을 확인하지 않으면 검색결과에서 음란물이 계속 숨겨집니다'가 보입니다.
+
+로그인과 연령 확인을 했는데도 안 바뀌면, 부모님(Family Link)·학교·회사·공용 와이파이 같은 관리자가 세이프서치를 잠근 것입니다.
+
+## 첫째 단계. 로그인 누르기
+
+<Shot
+  id="login"
+  src="/posts/safesearch-cannot-update/safesearch-cannot-update-login.webp"
+  alt="세이프서치 설정을 업데이트할 수 없을 때 오른쪽 위 로그인 버튼과 '이 설정에 대한 전체 액세스 권한이 없습니다' 안내 상자에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="로그인하지 않으면 '이 설정에 대한 전체 액세스 권한이 없습니다'가 보입니다. 오른쪽 위 '로그인'을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+주소창에 google.com/safesearch 를 넣고 Enter를 누릅니다.
+
+오른쪽 위 파란 '로그인' 버튼을 누릅니다.
+
+## 둘째 단계. 계정 로그인
+
+<Shot
+  id="account"
+  src="/posts/safesearch-cannot-update/safesearch-cannot-update-google-login.webp"
+  alt="세이프서치 설정 변경을 위한 Google 로그인 화면의 이메일 또는 휴대전화 입력칸과 다음 버튼에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="이메일 또는 휴대전화를 넣고 '다음'을 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+'이메일 또는 휴대전화' 칸에 Google 계정을 넣습니다.
+
+'다음'을 누르고 비밀번호를 넣어 로그인합니다. 로그인이 끝나면 세이프서치 화면으로 돌아옵니다.
+
+## 셋째 단계. 연령 확인 후 다시 선택
+
+<Shot
+  id="age"
+  src="/posts/safesearch-cannot-update/safesearch-cannot-update-age-verify.webp"
+  alt="현재 세이프서치 설정을 업데이트할 수 없을 때 누르는 안내 상자의 자세히 알아보기 링크와 사용 안함 항목에 주황색 상자와 화살표, 파란 번호가 표시되어 있습니다."
+  caption="'자세히 알아보기'를 눌러 연령 확인을 마친 뒤 '사용 안함'을 다시 누릅니다."
+  type="capture"
+  badge={false}
+/>
+
+로그인 뒤에도 파란 안내 상자가 남아 있으면 상자 안의 '자세히 알아보기'를 누릅니다.
+
+연령 확인 화면이 열리면 안내에 따라 본인 확인을 마칩니다.
+
+세이프서치 화면으로 돌아와 '사용 안함'을 다시 누릅니다. 이번에는 알림 없이 선택이 바뀝니다.
+
+## 그래도 안 바뀔 때
+
+<Shot
+  id="admin"
+  src="/posts/safesearch-cannot-update/safesearch-cannot-update-locked-by-admin.webp"
+  alt="세이프서치 자세히 알아보기를 펼친 화면에서 계정, 기기 또는 네트워크 관리자가 세이프서치를 제어한다는 문장에 주황색 상자와 파란 번호가 표시되어 있습니다."
+  caption="'세이프서치 자세히 알아보기'를 펼치면 관리자가 막을 수 있다는 안내가 나옵니다."
+  type="capture"
+  badge={false}
+/>
+
+오른쪽 위에 자물쇠가 보이면 누군가 세이프서치를 '필터'로 잠근 것입니다. 이때는 내가 바꿀 수 없습니다.
+
+- 자녀 계정이면 부모님이 Family Link 앱에서 바꿔야 합니다.
+- 학교·회사 계정이나 회사 PC라면 관리자에게 요청합니다.
+- 공용 와이파이에서만 안 되면 집 와이파이나 휴대폰 데이터로 바꿔서 다시 해 봅니다.
+- 백신 프로그램의 자녀 보호 기능이 켜져 있으면 그 기능을 끕니다.
+
+자세한 내용은 [Google 검색 고객센터 세이프서치 안내](https://support.google.com/websearch/answer/510?hl=ko)에 있습니다. 크롬 자체 설정이 안 바뀌는 문제는 [크롬 업데이트 오류 해결](/chrome-update-error/) 글도 함께 보세요.
