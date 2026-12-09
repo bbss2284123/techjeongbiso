@@ -1,0 +1,6 @@
+facts:
+  - id: F1
+    value: "크롬 브라우저 버전이 낮아 접속할 수 없습니다"
+    source: "https://support.google.com/chrome/answer/95414?hl=ko"
+    checkedAt: "2026-12-09"
+    note: "문구를 띄우는 특정 사이트는 확인하지 못해 일반 순서로 작성. 크롬이 사용자 에이전트를 Chrome/109로 보내면 버전 검사 페이지가 이 문구를 띄우는 것을 로컬 재현(크롬 156.0.8078.47, --user-agent 지정)으로 캡처. chrome://settings/help 버전, chrome://version 사용자 에이전트 줄은 크롬 156 한국어 화면에서 캡처. 재현 화면 사용자 에이전트 Chrome/109.0.0.0, 캡처 번호 1, 2. Windows 7·8.1의 마지막 크롬은 109(Google 공지, 2023년 1월 지원 종료), 최신 크롬은 Windows 10 이상 필요."
