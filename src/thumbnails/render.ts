@@ -52,11 +52,13 @@ export function wrapTitle(input: string): string[] {
   return [chars.slice(0, mid).join(""), chars.slice(mid).join("")];
 }
 
+// 1200px 캔버스는 모바일(약 390px)에서 0.325배로 줄어든다.
+// 제목 최소 54px(모바일 약 18px), 부제 34px(모바일 약 11px) 아래로 내리지 않는다.
 function titleSize(lines: string[]): number {
   const longest = Math.max(...lines.map((line) => [...line].length));
-  if (longest > 18) return 42;
-  if (longest > 14) return 50;
-  return 58;
+  if (longest > 18) return 54;
+  if (longest > 14) return 64;
+  return 76;
 }
 
 export async function renderOverlay(category: Category, title: string, subtitle: string): Promise<Buffer> {
@@ -70,7 +72,7 @@ export async function renderOverlay(category: Category, title: string, subtitle:
       height: "675px",
       flexDirection: "column",
       justifyContent: "center",
-      padding: "48px 500px 48px 64px",
+      padding: "44px 330px 44px 60px",
       background: "transparent",
     },
     [
@@ -104,7 +106,7 @@ export async function renderOverlay(category: Category, title: string, subtitle:
           {
             type: "span",
             props: {
-              style: { color: "#ffffff", fontSize: "22px", fontWeight: 800, fontFamily: "Pretendard" },
+              style: { color: "#ffffff", fontSize: "27px", fontWeight: 800, fontFamily: "Pretendard" },
               children: category.name,
             },
           },
@@ -118,7 +120,7 @@ export async function renderOverlay(category: Category, title: string, subtitle:
             color: "#ffffff",
             fontSize: `${size}px`,
             fontWeight: 800,
-            lineHeight: 1.18,
+            lineHeight: 1.16,
             letterSpacing: "-0.03em",
             fontFamily: "Pretendard",
             marginTop: index === 0 ? "0" : "2px",
@@ -134,12 +136,12 @@ export async function renderOverlay(category: Category, title: string, subtitle:
           style: {
             display: "flex",
             color: "rgba(255,255,255,0.92)",
-            fontSize: "26px",
-            fontWeight: 600,
+            fontSize: "34px",
+            fontWeight: 700,
             fontFamily: "Pretendard",
             lineHeight: 1.35,
           },
-          children: [...subtitle].slice(0, 32).join(""),
+          children: [...subtitle].slice(0, 26).join(""),
         },
       },
     ],
