@@ -36,7 +36,7 @@ const jsonLd = [
     description: post.data.description,
     datePublished: post.data.date,
     dateModified: post.data.updated,
-    author: { "@type": "Person", name: authorName(post), url: absoluteUrl("/author/") },
+    author: { "@type": "Organization", name: authorName(post), url: absoluteUrl("/author/") },
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
     mainEntityOfPage: url,
     image: absoluteUrl(post.data.heroImage),
@@ -50,6 +50,17 @@ const jsonLd = [
       { "@type": "ListItem", position: 3, name: post.data.title, item: url },
     ],
   },
+  ...(post.data.faq && post.data.faq.length > 0
+    ? [{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: post.data.faq.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: { "@type": "Answer", text: item.a },
+        })),
+      }]
+    : []),
   ...(post.data.verification !== "미검증"
     ? [{
         "@context": "https://schema.org",

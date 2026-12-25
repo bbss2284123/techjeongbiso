@@ -41,10 +41,10 @@ export const siteConfig = {
   indexNowKey: "3af6792e05584301a4ee7aa8119c6acc",
   author: {
     /** TODO: 실제 필명으로 바꾸세요. */
-    name: "테크정비소 에디터",
+    name: "테크정비소 편집팀",
     slug: "editor",
     role: "편집",
-    bio: "테크정비소 에디터는 자리표시자 이름입니다. 기기에서 확인한 화면과 공식 문서만 글로 남깁니다.",
+    bio: "테크정비소 편집팀은 기기에서 확인한 화면과 공식 문서만 글로 남깁니다.",
   },
   design: {
     fontFamily: '"Pretendard Variable", Pretendard, system-ui, sans-serif',
