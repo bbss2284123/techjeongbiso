@@ -86,6 +86,7 @@ const jsonLd = [
       <a class="cat-pill" href={`/category/${post.data.category}/`}>{category?.name}</a>
     </div>
     <h1>{post.data.title}</h1>
+    <p class="post-date"><time datetime={post.data.date}>{formatDot(post.data.date)} 발행</time></p>
     <section class="symptom">
       <strong>증상 요약</strong>
       <p>{post.data.symptoms}</p>
