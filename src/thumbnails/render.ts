@@ -41,7 +41,7 @@ function dataUri(file: string): string {
 
 export function wrapTitle(input: string): string[] {
   const raw = input.replace(/\r/g, "").trim();
-  if (raw.includes("\n")) return raw.split("\n").map((line) => line.trim()).filter(Boolean).slice(0, 3);
+  if (raw.includes("\n")) return raw.split("\n").map((line) => line.trim()).filter(Boolean).slice(0, 2);
   const chars = [...raw];
   if (chars.length <= 14) return [raw];
   const mid = Math.ceil(chars.length / 2);
@@ -52,13 +52,14 @@ export function wrapTitle(input: string): string[] {
   return [chars.slice(0, mid).join(""), chars.slice(mid).join("")];
 }
 
+// 2026-12-26 새 기준: 이미지 글자는 제목 1줄 + 핵심 숫자 1개 + 보조 1줄까지만.
+// 신규 글은 thumbTitle을 1줄로 쓰고, 부제는 18자 이내 1줄로 줄인다.
 // 1200px 캔버스는 모바일(약 390px)에서 0.325배로 줄어든다.
-// 제목 최소 54px(모바일 약 18px), 부제 34px(모바일 약 11px) 아래로 내리지 않는다.
 function titleSize(lines: string[]): number {
   const longest = Math.max(...lines.map((line) => [...line].length));
-  if (longest > 18) return 54;
-  if (longest > 14) return 64;
-  return 76;
+  if (longest > 18) return 64;
+  if (longest > 14) return 76;
+  return 88;
 }
 
 export async function renderOverlay(category: Category, title: string, subtitle: string): Promise<Buffer> {
@@ -136,12 +137,12 @@ export async function renderOverlay(category: Category, title: string, subtitle:
           style: {
             display: "flex",
             color: "rgba(255,255,255,0.92)",
-            fontSize: "34px",
+            fontSize: "40px",
             fontWeight: 700,
             fontFamily: "Pretendard",
             lineHeight: 1.35,
           },
-          children: [...subtitle].slice(0, 26).join(""),
+          children: [...subtitle].slice(0, 18).join(""),
         },
       },
     ],
